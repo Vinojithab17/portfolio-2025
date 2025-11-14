@@ -120,7 +120,7 @@ const Contact = () => {
           >
             <FiLinkedin />
           </SocialLink>
-          <SocialLink href="mailto:your.email@example.com">
+          <SocialLink href="mailto:vinojithab17@gmail.com">
             <FiMail />
           </SocialLink>
         </SocialLinks>

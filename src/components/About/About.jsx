@@ -94,6 +94,7 @@ const SkillItem = styled.li`
 
 const About = () => {
   const skills = [
+    "Golang",
     "Java",
     "JavaScript",
     "React.js",
@@ -131,12 +132,11 @@ const About = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            Hi, I am VINOJITH GUNARATNE from Ampara, Sri Lanka. Currently I am a
-            graduate from University of Moratuwa, departmant of Computer Science
-            and Engineering. I'm a passionate engineer with a strong foundation
-            in software engineering and a keen eye for creating elegant
-            solutions. I strive to build applications that are both performant
-            and user-friendly.
+            Hi, I am VINOJITH GUNARATNE. Currently I working as a Software
+            Engineer - Product Prototyping. I'm a passionate Engineer with a
+            strong foundation in software engineering and a keen eye for
+            creating elegant solutions. I strive to build applications that are
+            both performant and user-friendly.
           </Description>
 
           <SkillsList

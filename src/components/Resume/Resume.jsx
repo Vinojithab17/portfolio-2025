@@ -126,7 +126,7 @@ const Resume = () => {
       title: "Software Engineer",
       company: "Thakshana Technologies",
       description:
-        "Developing both web based and mobile applications using Flutter and Spring Boot.",
+        "Working on a Network Management System project. Developed services to handle real-time configuration updates and status reporting between the device and server over UDP.",
     },
     {
       date: "2023 Jul - 2024 Jun",
